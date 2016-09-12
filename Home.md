@@ -1,1 +1,1 @@
-Welcome to the exotic-experiment wiki!
+Welcome to the exotic-rpi wiki!
